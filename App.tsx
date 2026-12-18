@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Bell } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import FloatingCTA from './components/FloatingCTA';
@@ -19,23 +19,24 @@ function App({ initialPage }: { initialPage?: Page }) {
     <NavigationProvider currentPage={currentPage} setCurrentPage={setCurrentPage}>
       <div className="min-h-screen bg-[#010A13] text-white selection:bg-lol-gold selection:text-black font-sans flex flex-col">
         
-        {/* Top Ticker - Persistent */}
-        <div className="bg-[#091428] border-b border-[#1E2328] h-10 overflow-hidden flex items-center relative z-50 flex-shrink-0">
-          <div className="bg-lol-gold/10 px-4 h-full flex items-center border-r border-[#1E2328] z-10">
-            <Bell className="w-4 h-4 text-lol-gold mr-2 animate-bounce" />
-            <span className="text-xs font-bold text-lol-gold uppercase tracking-wider whitespace-nowrap">Live Updates</span>
-          </div>
-          <div className="flex-1 overflow-hidden relative">
-            <div className="animate-scroll whitespace-nowrap absolute top-1/2 -translate-y-1/2 left-0 flex gap-12 text-xs text-gray-400">
-              <span>[판매완료] <span className="text-lol-blue">Diamond 2</span> - KDA 올스킨 보유 계정 (방금 전)</span>
-              <span>[신규등록] <span className="text-lol-gold">Master</span> - 승률 70% 정글러 계정 등록됨</span>
-              <span>[공지사항] 2024년 5월 보안 업데이트 완료 - 안전 거래 시스템 강화</span>
-              <span>[판매완료] <span className="text-gray-300">Unranked</span> - 30레벨, 5만 BE 보유 계정 (1분 전)</span>
-              <span>[리뷰] "진짜 결제하자마자 바로 나오네요 대박" - park***님 (5.0점)</span>
-               <span>[판매완료] <span className="text-emerald-400">Emerald 1</span> - 미드 챔피언 올보유 (3분 전)</span>
+        {/* Seller information remains available without signing in or running JS. */}
+        <details className="group bg-[#091b2f] text-[#f4f7fb] border-b border-[#30455a]">
+          <summary className="list-none cursor-pointer flex items-center justify-center gap-3 px-3 py-3 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-300">
+            <span className="font-bold text-[#f6d799]">내 롤 계정 팔기</span>
+            <span className="border-l border-slate-500 pl-3">시세 확인과 판매 신청</span>
+            <ChevronDown aria-hidden="true" className="h-4 w-4 group-open:rotate-180" />
+          </summary>
+          <div className="max-w-2xl mx-auto px-5 pt-2 pb-6 text-sm leading-6 break-keep">
+            <p className="font-bold text-base text-[#f6d799]">직접 만든 롤 계정(1대주)만 신청할 수 있어요.</p>
+            <p className="mt-2">로그인 후 라이엇 ID와 챔피언·스킨 수를 입력하면 예상 정산금이 나와요. 개수를 모르면 기본값으로 먼저 확인할 수 있어요. 실제 계정 상태에 따라 금액이 달라질 수 있습니다.</p>
+            <p className="mt-2">검토를 통과한 계정은 24시간 안에 판매가 완료되고, 판매 확정 시 포인트로 정산돼요. 현금 출금은 별도 신청이며 수수료가 붙습니다.</p>
+            <p className="mt-2 text-slate-300">라이엇 이용약관은 계정 판매와 양도를 금지하며, 이용 제한 위험이 있습니다.</p>
+            <div className="grid gap-3 sm:grid-cols-2 mt-4 text-center font-bold">
+              <a className="rounded-md border border-[#a1b7ce] py-3 hover:underline" href="https://xn--bp2bs0ne3dj3ao4xing.net/?bmode=view&amp;idx=177107459&amp;utm_source=lolaccountshop_shop&amp;utm_medium=referral&amp;utm_campaign=lol_owner_20261219&amp;utm_content=guide">로그인 없이 신청 방법 보기</a>
+              <a className="rounded-md bg-[#f6d799] text-[#091b2f] py-3 hover:underline" href="https://xn--bp2bs0ne3dj3ao4xing.com/sell?utm_source=lolaccountshop_shop&amp;utm_medium=referral&amp;utm_campaign=lol_owner_20261219&amp;utm_content=estimate">로그인 후 시세 확인하기</a>
             </div>
           </div>
-        </div>
+        </details>
 
         {/* Header - Persistent */}
         <Header />
