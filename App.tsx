@@ -28,7 +28,7 @@ function App({ initialPage }: { initialPage?: Page }) {
           </summary>
           <div className="max-w-2xl mx-auto px-5 pt-2 pb-6 text-sm leading-6 break-keep">
             <p className="font-bold text-base text-[#f6d799]">직접 만든 롤 계정(1대주)만 신청할 수 있어요.</p>
-            <p className="mt-2">로그인 후 라이엇 ID와 챔피언·스킨 수를 입력하면 예상 정산금이 나와요. 개수를 모르면 기본값으로 먼저 확인할 수 있어요. 실제 계정 상태에 따라 금액이 달라질 수 있습니다.</p>
+            <p className="mt-2">로그인 후 라이엇 ID와 챔피언·스킨 수를 입력하면 예상 정산금이 나와요. 개수를 모르면 기본값으로 먼저 확인할 수 있어요. 신청 후에는 담당자가 계정에 로그인해 상태를 확인하며, 최종 정산금은 달라질 수 있어요.</p>
             <p className="mt-2">검토를 통과한 계정은 24시간 안에 판매가 완료되고, 판매 확정 시 포인트로 정산돼요. 현금 출금은 별도 신청이며 수수료가 붙습니다.</p>
             <p className="mt-2 text-slate-300">라이엇 이용약관은 계정 판매와 양도를 금지하며, 이용 제한 위험이 있습니다.</p>
             <div className="grid gap-3 sm:grid-cols-2 mt-4 text-center font-bold">
